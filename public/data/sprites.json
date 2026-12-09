@@ -1,6 +1,6 @@
 {
   "source": "fortnite.gg (primary) + fortnite.fandom.com (fallback/cross-reference)",
-  "generated": "2026-12-08T17:53:56.647Z",
+  "generated": "2026-12-09T03:28:40.154Z",
   "currentSeason": 44,
   "familyCount": 98,
   "variantCount": 384,
@@ -24,7 +24,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-water-sprite",
@@ -45,7 +45,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-water-sprite",
@@ -66,7 +66,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-water-sprite",
@@ -87,7 +87,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-water-sprite",
@@ -108,7 +108,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-water-sprite",
@@ -129,7 +129,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-water-sprite",
@@ -150,7 +150,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "earth-sprite",
@@ -171,7 +171,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-earth-sprite",
@@ -192,7 +192,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-earth-sprite",
@@ -213,7 +213,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-earth-sprite",
@@ -234,7 +234,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-earth-sprite",
@@ -255,7 +255,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-earth-sprite",
@@ -276,7 +276,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-earth-sprite",
@@ -297,7 +297,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fire-sprite",
@@ -318,7 +318,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-fire-sprite",
@@ -344,7 +344,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-fire-sprite",
@@ -370,7 +370,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-fire-sprite",
@@ -391,7 +391,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-fire-sprite",
@@ -417,7 +417,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-fire-sprite",
@@ -443,7 +443,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-fire-sprite",
@@ -469,7 +469,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "duck-sprite",
@@ -490,7 +490,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-duck-sprite",
@@ -516,7 +516,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-duck-sprite",
@@ -537,7 +537,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-duck-sprite",
@@ -563,7 +563,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-duck-sprite",
@@ -589,7 +589,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "ghost-sprite",
@@ -610,7 +610,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-ghost-sprite",
@@ -636,7 +636,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-ghost-sprite",
@@ -657,7 +657,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-ghost-sprite",
@@ -683,7 +683,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-ghost-sprite",
@@ -709,7 +709,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "demon-sprite",
@@ -730,7 +730,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-demon-sprite",
@@ -756,7 +756,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-demon-sprite",
@@ -777,7 +777,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-demon-sprite",
@@ -803,7 +803,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-demon-sprite",
@@ -829,7 +829,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "king-sprite",
@@ -850,7 +850,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-king-sprite",
@@ -876,7 +876,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-king-sprite",
@@ -897,7 +897,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-king-sprite",
@@ -923,7 +923,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-king-sprite",
@@ -949,7 +949,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "dream-sprite",
@@ -970,7 +970,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-dream-sprite",
@@ -996,7 +996,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-dream-sprite",
@@ -1017,7 +1017,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-dream-sprite",
@@ -1043,7 +1043,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-dream-sprite",
@@ -1069,7 +1069,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "punk-sprite",
@@ -1090,7 +1090,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-punk-sprite",
@@ -1116,7 +1116,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-punk-sprite",
@@ -1137,7 +1137,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-punk-sprite",
@@ -1163,7 +1163,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-punk-sprite",
@@ -1189,7 +1189,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "burnt-peanut",
@@ -1210,7 +1210,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "zero-point-sprite",
@@ -1231,7 +1231,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-zero-point-sprite",
@@ -1257,7 +1257,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-zero-point-sprite",
@@ -1283,7 +1283,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-zero-point-sprite",
@@ -1304,7 +1304,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-zero-point-sprite",
@@ -1330,7 +1330,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-zero-point-sprite",
@@ -1356,7 +1356,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-zero-point-sprite",
@@ -1382,7 +1382,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-zero-point-sprite",
@@ -1408,7 +1408,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fishy-sprite",
@@ -1429,7 +1429,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-fishy-sprite",
@@ -1455,7 +1455,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-fishy-sprite",
@@ -1476,7 +1476,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-fishy-sprite",
@@ -1502,7 +1502,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-fishy-sprite",
@@ -1528,7 +1528,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "striker-sprite",
@@ -1549,7 +1549,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-striker-sprite",
@@ -1575,7 +1575,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-striker-sprite",
@@ -1596,7 +1596,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-striker-sprite",
@@ -1622,7 +1622,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-striker-sprite",
@@ -1648,7 +1648,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "aura-sprite",
@@ -1669,7 +1669,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-aura-sprite",
@@ -1695,7 +1695,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-aura-sprite",
@@ -1716,7 +1716,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-aura-sprite",
@@ -1742,7 +1742,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-aura-sprite",
@@ -1768,7 +1768,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "boss-sprite",
@@ -1789,7 +1789,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-boss-sprite",
@@ -1815,7 +1815,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-boss-sprite",
@@ -1836,7 +1836,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-boss-sprite",
@@ -1862,7 +1862,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-boss-sprite",
@@ -1888,7 +1888,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "grim-sprite",
@@ -1909,7 +1909,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-grim-sprite",
@@ -1935,7 +1935,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-grim-sprite",
@@ -1956,7 +1956,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-grim-sprite",
@@ -1982,7 +1982,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-grim-sprite",
@@ -2008,7 +2008,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-grim-sprite",
@@ -2034,7 +2034,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-grim-sprite",
@@ -2060,7 +2060,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "air-sprite",
@@ -2081,7 +2081,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-air-sprite",
@@ -2102,7 +2102,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-air-sprite",
@@ -2123,7 +2123,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-air-sprite",
@@ -2144,7 +2144,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-air-sprite",
@@ -2165,7 +2165,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "seven-sprite",
@@ -2186,7 +2186,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-seven-sprite",
@@ -2212,7 +2212,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-seven-sprite",
@@ -2233,7 +2233,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-seven-sprite",
@@ -2259,7 +2259,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-seven-sprite",
@@ -2285,7 +2285,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "batman-sprite",
@@ -2306,7 +2306,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-batman-sprite",
@@ -2332,7 +2332,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-batman-sprite",
@@ -2353,7 +2353,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-batman-sprite",
@@ -2379,7 +2379,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cube-batman-sprite",
@@ -2405,7 +2405,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-batman-sprite",
@@ -2431,7 +2431,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "pollo-sprite",
@@ -2452,7 +2452,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "vini-jr-sprite",
@@ -2473,7 +2473,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "ironmouse-sprite",
@@ -2494,7 +2494,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "john-wick-sprite",
@@ -2515,7 +2515,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "peeky-peely-sprite",
@@ -2536,7 +2536,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-peeky-peely-sprite",
@@ -2562,7 +2562,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-peeky-peely-sprite",
@@ -2583,7 +2583,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-peeky-peely-sprite",
@@ -2609,7 +2609,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-peeky-peely-sprite",
@@ -2635,7 +2635,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "lootin-llama-sprite",
@@ -2656,7 +2656,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-lootin-llama-sprite",
@@ -2682,7 +2682,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-lootin-llama-sprite",
@@ -2703,7 +2703,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "galaxy-lootin-llama-sprite",
@@ -2729,7 +2729,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-lootin-llama-sprite",
@@ -2755,7 +2755,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "sonic-sprite",
@@ -2776,7 +2776,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-sonic-sprite",
@@ -2797,7 +2797,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-sonic-sprite",
@@ -2818,7 +2818,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-sonic-sprite",
@@ -2839,7 +2839,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-sonic-sprite",
@@ -2860,7 +2860,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-sonic-sprite",
@@ -2881,7 +2881,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "tails-sprite",
@@ -2902,7 +2902,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-tails-sprite",
@@ -2923,7 +2923,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-tails-sprite",
@@ -2944,7 +2944,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-tails-sprite",
@@ -2965,7 +2965,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-tails-sprite",
@@ -2986,7 +2986,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-tails-sprite",
@@ -3007,7 +3007,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "shadow-sprite",
@@ -3028,7 +3028,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-shadow-sprite",
@@ -3049,7 +3049,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-shadow-sprite",
@@ -3070,7 +3070,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-shadow-sprite",
@@ -3091,7 +3091,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-shadow-sprite",
@@ -3112,7 +3112,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-shadow-sprite",
@@ -3133,7 +3133,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "8-bit-sprite",
@@ -3154,7 +3154,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-8-bit-sprite",
@@ -3175,7 +3175,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-8-bit-sprite",
@@ -3196,7 +3196,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-8-bit-sprite",
@@ -3217,7 +3217,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-8-bit-sprite",
@@ -3238,7 +3238,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-8-bit-sprite",
@@ -3259,7 +3259,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "jackrabbit-sprite",
@@ -3280,7 +3280,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-jackrabbit-sprite",
@@ -3301,7 +3301,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-jackrabbit-sprite",
@@ -3322,7 +3322,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-jackrabbit-sprite",
@@ -3343,7 +3343,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-jackrabbit-sprite",
@@ -3364,7 +3364,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-jackrabbit-sprite",
@@ -3385,7 +3385,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "crown-sprite",
@@ -3406,7 +3406,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-crown-sprite",
@@ -3427,7 +3427,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-crown-sprite",
@@ -3448,7 +3448,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-crown-sprite",
@@ -3469,7 +3469,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-crown-sprite",
@@ -3490,7 +3490,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-crown-sprite",
@@ -3511,7 +3511,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "killswitch-sprite",
@@ -3532,7 +3532,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-killswitch-sprite",
@@ -3553,7 +3553,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-killswitch-sprite",
@@ -3574,7 +3574,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-killswitch-sprite",
@@ -3595,7 +3595,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-killswitch-sprite",
@@ -3616,7 +3616,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-killswitch-sprite",
@@ -3637,7 +3637,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "klombo-sprite",
@@ -3658,7 +3658,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-klombo-sprite",
@@ -3679,7 +3679,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-klombo-sprite",
@@ -3700,7 +3700,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-klombo-sprite",
@@ -3721,7 +3721,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-klombo-sprite",
@@ -3742,7 +3742,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-klombo-sprite",
@@ -3763,7 +3763,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-klombo-sprite",
@@ -3784,7 +3784,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "jonesy-sprite",
@@ -3805,7 +3805,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-jonesy-sprite",
@@ -3831,7 +3831,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-jonesy-sprite",
@@ -3857,7 +3857,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg+wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-jonesy-sprite",
@@ -3878,7 +3878,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-jonesy-sprite",
@@ -3899,7 +3899,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-jonesy-sprite",
@@ -3920,7 +3920,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-jonesy-sprite",
@@ -3941,7 +3941,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "adventure-sprite",
@@ -3962,7 +3962,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-adventure-sprite",
@@ -3983,7 +3983,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-adventure-sprite",
@@ -4004,7 +4004,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-adventure-sprite",
@@ -4025,7 +4025,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-adventure-sprite",
@@ -4046,7 +4046,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-adventure-sprite",
@@ -4067,7 +4067,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-adventure-sprite",
@@ -4088,7 +4088,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bush-sprite",
@@ -4109,7 +4109,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-bush-sprite",
@@ -4130,7 +4130,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-bush-sprite",
@@ -4151,7 +4151,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-bush-sprite",
@@ -4172,7 +4172,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-bush-sprite",
@@ -4193,7 +4193,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-bush-sprite",
@@ -4214,7 +4214,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-bush-sprite",
@@ -4235,7 +4235,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "storm-scout-sprite",
@@ -4256,7 +4256,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-storm-scout-sprite",
@@ -4277,7 +4277,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-storm-scout-sprite",
@@ -4298,7 +4298,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-storm-scout-sprite",
@@ -4319,7 +4319,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-storm-scout-sprite",
@@ -4340,7 +4340,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-storm-scout-sprite",
@@ -4361,7 +4361,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "mega-man-sprite",
@@ -4382,7 +4382,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "overshield-sprite",
@@ -4403,7 +4403,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-overshield-sprite",
@@ -4424,7 +4424,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-overshield-sprite",
@@ -4445,7 +4445,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-overshield-sprite",
@@ -4466,7 +4466,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-overshield-sprite",
@@ -4487,7 +4487,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-overshield-sprite",
@@ -4508,7 +4508,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "x-ray-sprite",
@@ -4529,7 +4529,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-x-ray-sprite",
@@ -4550,7 +4550,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheatmaster-x-ray-sprite",
@@ -4571,7 +4571,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-x-ray-sprite",
@@ -4592,7 +4592,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-x-ray-sprite",
@@ -4613,7 +4613,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-x-ray-sprite",
@@ -4634,7 +4634,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "onigiri-sprite",
@@ -4655,7 +4655,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-onigiri-sprite",
@@ -4676,7 +4676,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheatmaster-onigiri-sprite",
@@ -4697,7 +4697,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-onigiri-sprite",
@@ -4718,7 +4718,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-onigiri-sprite",
@@ -4739,7 +4739,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-onigiri-sprite",
@@ -4760,7 +4760,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "blinky-sprite",
@@ -4781,7 +4781,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-blinky-sprite",
@@ -4802,7 +4802,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-blinky-sprite",
@@ -4823,7 +4823,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-blinky-sprite",
@@ -4844,7 +4844,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-blinky-sprite",
@@ -4865,7 +4865,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-blinky-sprite",
@@ -4886,7 +4886,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "birthday-sprite",
@@ -4907,7 +4907,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-birthday-sprite",
@@ -4928,7 +4928,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-birthday-sprite",
@@ -4949,7 +4949,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-birthday-sprite",
@@ -4970,7 +4970,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-birthday-sprite",
@@ -4991,7 +4991,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-birthday-sprite",
@@ -5012,7 +5012,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "morgana-sprite",
@@ -5033,7 +5033,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-morgana-sprite",
@@ -5054,7 +5054,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-morgana-sprite",
@@ -5075,7 +5075,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-morgana-sprite",
@@ -5096,7 +5096,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-morgana-sprite",
@@ -5117,7 +5117,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-morgana-sprite",
@@ -5138,7 +5138,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "crash-bandicoot-sprite",
@@ -5159,7 +5159,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-crash-bandicoot-sprite",
@@ -5180,7 +5180,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-crash-bandicoot-sprite",
@@ -5201,7 +5201,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-crash-bandicoot-sprite",
@@ -5222,7 +5222,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-crash-bandicoot-sprite",
@@ -5243,7 +5243,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-crash-bandicoot-sprite",
@@ -5264,7 +5264,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "pond-sprite",
@@ -5285,7 +5285,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-pond-sprite",
@@ -5306,7 +5306,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-pond-sprite",
@@ -5327,7 +5327,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-pond-sprite",
@@ -5348,7 +5348,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-pond-sprite",
@@ -5369,7 +5369,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-pond-sprite",
@@ -5390,7 +5390,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "spooky-dash-sprite",
@@ -5411,7 +5411,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-spooky-dash-sprite",
@@ -5432,7 +5432,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-spooky-dash-sprite",
@@ -5453,7 +5453,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "quack-spooky-dash-sprite",
@@ -5474,7 +5474,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-spooky-dash-sprite",
@@ -5495,7 +5495,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-spooky-dash-sprite",
@@ -5516,7 +5516,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-spooky-dash-sprite",
@@ -5537,7 +5537,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "dumpster-dive-sprite",
@@ -5558,7 +5558,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-dumpster-dive-sprite",
@@ -5579,7 +5579,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheat-master-dumpster-dive-sprite",
@@ -5600,7 +5600,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-dumpster-dive-sprite",
@@ -5621,7 +5621,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-dumpster-dive-sprite",
@@ -5642,7 +5642,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-dumpster-dive-sprite",
@@ -5663,7 +5663,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "the-deer-sprite",
@@ -5684,7 +5684,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-the-deer-sprite",
@@ -5705,7 +5705,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheatmaster-the-deer-sprite",
@@ -5726,7 +5726,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-the-deer-sprite",
@@ -5747,7 +5747,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-the-deer-sprite",
@@ -5768,7 +5768,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-the-deer-sprite",
@@ -5789,7 +5789,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "vampire-sprite",
@@ -5810,7 +5810,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-vampire-sprite",
@@ -5831,7 +5831,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheatmaster-vampire-sprite",
@@ -5852,7 +5852,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-vampire-sprite",
@@ -5873,7 +5873,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-vampire-sprite",
@@ -5894,7 +5894,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-vampire-sprite",
@@ -5915,7 +5915,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "honey-sprite",
@@ -5936,7 +5936,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-honey-sprite",
@@ -5957,7 +5957,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheatmaster-honey-sprite",
@@ -5978,7 +5978,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-honey-sprite",
@@ -5999,7 +5999,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-honey-sprite",
@@ -6020,7 +6020,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-honey-sprite",
@@ -6041,7 +6041,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "one-wish-willow-sprite",
@@ -6062,7 +6062,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-one-wish-willow-sprite",
@@ -6083,7 +6083,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cheatmaster-one-wish-willow-sprite",
@@ -6104,7 +6104,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "loot-hacker-one-wish-willow-sprite",
@@ -6125,7 +6125,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "bounty-hunter-one-wish-willow-sprite",
@@ -6146,7 +6146,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "trick-or-treat-one-wish-willow-sprite",
@@ -6167,7 +6167,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "halfpeel-d",
@@ -6188,7 +6188,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-halfpeel-d",
@@ -6209,7 +6209,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-halfpeel-d",
@@ -6230,7 +6230,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-halfpeel-d",
@@ -6251,7 +6251,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "re-pete",
@@ -6272,7 +6272,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-re-pete",
@@ -6293,7 +6293,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-re-pete",
@@ -6314,7 +6314,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-re-pete",
@@ -6335,7 +6335,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "barry-o-fish",
@@ -6356,7 +6356,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-barry-o-fish",
@@ -6377,7 +6377,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-barry-o-fish",
@@ -6398,7 +6398,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-barry-o-fish",
@@ -6419,7 +6419,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "wayfinder",
@@ -6440,7 +6440,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-wayfinder",
@@ -6461,7 +6461,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-wayfinder",
@@ -6482,7 +6482,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-wayfinder",
@@ -6503,7 +6503,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "chester",
@@ -6524,7 +6524,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-chester",
@@ -6545,7 +6545,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-chester",
@@ -6566,7 +6566,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-chester",
@@ -6587,7 +6587,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "kelper",
@@ -6608,7 +6608,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-kelper",
@@ -6629,7 +6629,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-kelper",
@@ -6650,7 +6650,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-kelper",
@@ -6671,7 +6671,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "exmarks",
@@ -6692,7 +6692,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-exmarks",
@@ -6713,7 +6713,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-exmarks",
@@ -6734,7 +6734,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-exmarks",
@@ -6755,7 +6755,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "lil-squibbly",
@@ -6776,7 +6776,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-lil-squibbly",
@@ -6797,7 +6797,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-lil-squibbly",
@@ -6818,7 +6818,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-lil-squibbly",
@@ -6839,7 +6839,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "transponder-snail",
@@ -6860,7 +6860,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "lil-flacko",
@@ -6881,7 +6881,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-lil-flacko",
@@ -6902,7 +6902,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-lil-flacko",
@@ -6923,7 +6923,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-lil-flacko",
@@ -6944,7 +6944,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "lil-uzi-vert-jr",
@@ -6965,7 +6965,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-lil-uzi-vert-jr",
@@ -6986,7 +6986,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-lil-uzi-vert-jr",
@@ -7007,7 +7007,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-lil-uzi-vert-jr",
@@ -7028,7 +7028,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "plundarrgh",
@@ -7049,7 +7049,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-plundarrgh",
@@ -7070,7 +7070,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-plundarrgh",
@@ -7091,7 +7091,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-plundarrgh",
@@ -7112,7 +7112,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "sweet-dreams",
@@ -7133,7 +7133,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "squiplash",
@@ -7154,7 +7154,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-squiplash",
@@ -7175,7 +7175,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-squiplash",
@@ -7196,7 +7196,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-squiplash",
@@ -7217,7 +7217,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "sir-oscar-the-second",
@@ -7238,7 +7238,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-sir-oscar-the-second",
@@ -7259,7 +7259,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-sir-oscar-the-second",
@@ -7280,7 +7280,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-sir-oscar-the-second",
@@ -7301,7 +7301,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "mini-miku",
@@ -7322,7 +7322,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gold-mini-miku",
@@ -7343,7 +7343,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fortune-mini-miku",
@@ -7364,7 +7364,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cursed-mini-miku",
@@ -7385,7 +7385,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "zee",
@@ -7406,7 +7406,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "nox",
@@ -7427,7 +7427,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "nox-out-of-time",
@@ -7448,7 +7448,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-nox",
@@ -7469,7 +7469,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "specks",
@@ -7495,7 +7495,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-specks",
@@ -7516,7 +7516,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "stitchup",
@@ -7542,7 +7542,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-stitchup",
@@ -7563,7 +7563,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fixem",
@@ -7589,7 +7589,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-fixem",
@@ -7610,7 +7610,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "burdie",
@@ -7636,7 +7636,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-burdee",
@@ -7657,7 +7657,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "maddival",
@@ -7683,7 +7683,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-maddival",
@@ -7704,7 +7704,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "durrry",
@@ -7730,7 +7730,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-durrry",
@@ -7751,7 +7751,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "cammo",
@@ -7777,7 +7777,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-cammo",
@@ -7798,7 +7798,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "dirk",
@@ -7824,7 +7824,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-dirk",
@@ -7845,7 +7845,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "fin",
@@ -7871,7 +7871,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "infinite-fin",
@@ -7892,7 +7892,7 @@
       "currentlyLive": true,
       "availability": "live",
       "source": "fortnite.gg",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-aura-sprite",
@@ -7918,7 +7918,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-batman-sprite",
@@ -7944,7 +7944,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-boss-sprite",
@@ -7970,7 +7970,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-boss-sprite",
@@ -7996,7 +7996,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "dash-sprite",
@@ -8017,7 +8017,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-demon-sprite",
@@ -8043,7 +8043,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-dream-sprite",
@@ -8069,7 +8069,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-dream-sprite",
@@ -8095,7 +8095,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-duck-sprite",
@@ -8121,7 +8121,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "holofoil-duck-sprite",
@@ -8147,7 +8147,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-fire-sprite",
@@ -8173,7 +8173,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-fire-sprite",
@@ -8199,7 +8199,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-fishy-sprite",
@@ -8225,7 +8225,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-ghost-sprite",
@@ -8251,7 +8251,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-ghost-sprite",
@@ -8277,7 +8277,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-grim-sprite",
@@ -8303,7 +8303,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-king-sprite",
@@ -8329,7 +8329,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-lootin-llama-sprite",
@@ -8355,7 +8355,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-peeky-peely-sprite",
@@ -8381,7 +8381,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-punk-sprite",
@@ -8407,7 +8407,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gem-punk-sprite",
@@ -8433,7 +8433,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-seven-sprite",
@@ -8459,7 +8459,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-striker-sprite",
@@ -8485,7 +8485,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "superman-sprite",
@@ -8506,7 +8506,7 @@
       "currentlyLive": false,
       "availability": "vaulted",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     },
     {
       "id": "gummy-zero-point-sprite",
@@ -8532,7 +8532,7 @@
       "currentlyLive": false,
       "availability": "unknown",
       "source": "wiki",
-      "lastVerified": "2026-12-08T17:53:56.647Z"
+      "lastVerified": "2026-12-09T03:28:40.154Z"
     }
   ]
 }
